@@ -1,5 +1,4 @@
 # OSS-Audit-24BAI10572
-# Open Source Audit Project
 
 ## Student Details
 - Name: Arnav Sharma
